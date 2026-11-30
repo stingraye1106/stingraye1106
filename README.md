@@ -2,12 +2,11 @@
 I'm a game developer who's passionate about improving my existing skillset and learning new techniques.
 I am more experienced in developing with Unity, but I am currently learning how to make games with Godot!
 
-#### Links
-* [LinkedIn](https://www.linkedin.com/in/andrea-limkinglam/)
-* [itch.io](https://stingraye.itch.io/)
-
 <!--
 **stingraye1106/stingraye1106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+#### Links
+* [LinkedIn](https://www.linkedin.com/in/andrea-limkinglam/)
 * [itch.io](https://stingraye.itch.io/)
 
 Here are some ideas to get you started:
