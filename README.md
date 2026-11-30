@@ -1,13 +1,6 @@
 ### ✨ Hi there! I'm Rhea ✨
-I'm a game developer who's passionate about learning new ideas and creating quality projects. During my free time, I work on small personal projects. (On top of playing video games!)
-
-#### Skills I'm actively learning
-* Unity game development (2D and 3D) 🎮
-* Digital illustrations and 2D asset creation using Clip Studio Paint / Ibis Paint 🎨
-
-#### Skills I am open to explore
-* Game development in Unreal Engine / Godot
-* Pixel art for 2D games
+I'm a game developer who's passionate about improving my existing skillset and learning new techniques.
+I am more experienced in developing with Unity, but I am currently learning how to make games with Godot!
 
 #### Links
 * [LinkedIn](https://www.linkedin.com/in/andrea-limkinglam/)
